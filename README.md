@@ -8,19 +8,7 @@ This project focuses on building a real-world music player interface while impro
 
 ## 🚀 Live Project Preview
 
-(Add your deployed link here if you host it)
-
-Example:
-https://your-project-link.com
-
----
-
-## 📸 Project Screenshot
-
-(Add screenshot here)
-
-Example:
-![Spotify Clone Preview](./assets/project-preview.png)
+https://Spotify-UI.harshchaudhary.dev
 
 ---
 
@@ -132,8 +120,6 @@ Follow my journey as I build projects and improve every day.
 ## 👨‍💻 Author
 
 **Harsh Chaudhary**
-
-GitHub: (Add your GitHub profile link)
 
 ---
 
